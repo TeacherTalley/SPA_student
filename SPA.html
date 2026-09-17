@@ -346,7 +346,7 @@ code {
 	font-size: inherit;
 }
 
-/* Page Break : use <div class="page"/> to insert page break
+/* Page Break : use <div class="page"/> or <div class="page"></div> to insert page break
 -------------------------------------------------------- */
 .page {
 	page-break-after: always;
@@ -400,6 +400,7 @@ code {
 <li>Include at least <strong>one case where no path exists</strong> (optional challenge).</li>
 </ol>
 <p>The helper function <code>printRouteResult()</code> is provided and handles formatting, so you only need to provide city IDs and let it print the distance and route with city names.</p>
+<p>Capture your output and add it to your github repository.</p>
 <h2 id="required-problem">Required Problem</h2>
 <p>Find the shortest route from Seattle (0) to Phoenix (7).</p>
 <p>Then find shortest routes for at least 2 additional city pairs.</p>
@@ -420,6 +421,9 @@ code {
 <li>List which routes you tested and their distances</li>
 <li>One sentence explaining why shortest-path queries are useful in real systems</li>
 </ul>
+<ol start="3">
+<li>Captured output from your program after running successfully.</li>
+</ol>
 <h2 id="constraints">Constraints</h2>
 <ul>
 <li>Do not modify the shortest-path logic in <code>Graph.h</code>.</li>
@@ -429,16 +433,13 @@ code {
 </ul>
 <h2 id="grading-rubric-100-points">Grading Rubric (100 points)</h2>
 <ul>
-<li>Network construction (all edges added and verified): 25</li>
-<li>Required route (Seattle -&gt; Phoenix) solved correctly: 30</li>
+<li>Network construction (all edges added and verified): 20</li>
+<li>Required route (Seattle -&gt; Phoenix) solved correctly: 25</li>
 <li>Two additional routes solved correctly using <code>printRouteResult()</code>: 25</li>
 <li>Comment summary showing routes tested and explanation: 10</li>
 <li>Code compiles without warnings: 10</li>
+<li>Captured output is in repository and has expected content: 10</li>
 </ul>
-<h2 id="build-and-run">Build and Run</h2>
-<pre class="hljs"><code><div>g++ -std=c++11 main.cpp -o route_assignment
-./route_assignment
-</div></code></pre>
 <h2 id="notes">Notes</h2>
 <ul>
 <li>Time complexity of provided shortest-path operation is O(V + E) for one query.</li>
